@@ -1,5 +1,3 @@
--- Analytical Query 1
-
 -- Which topic consumed the most study time?
 
 SELECT
@@ -18,8 +16,6 @@ GROUP BY t.topic_name
 ORDER BY total_study_minutes DESC;
 
 
-
--- Analytical Query 2
 
 -- Which resources are used the most?
 
@@ -40,8 +36,6 @@ GROUP BY r.resource_name
 ORDER BY topics_using_resource DESC;
 
 
--- Analytical Query 3
-
 -- Compare planned vs actual study time
 
 SELECT
@@ -61,8 +55,6 @@ FROM study_sessions
 ORDER BY study_date;
 
 
--- Analytical Query 4
-
 -- Which days were most productive?
 
 SELECT
@@ -78,9 +70,6 @@ FROM daily_stats
 ORDER BY xp_points DESC,
          tasks_completed DESC;
 
-
-
--- Analytical Query 5
 
 -- Which topics are neglected?
 
