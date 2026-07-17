@@ -8,9 +8,11 @@ ADD COLUMN estimated_difficulty VARCHAR(20) AFTER domain,
 
 ADD COLUMN actual_difficulty VARCHAR(20) AFTER estimated_difficulty;
 
+
 ALTER TABLE projects
 
 DROP COLUMN difficulty;
+
 
 ALTER TABLE study_sessions
 

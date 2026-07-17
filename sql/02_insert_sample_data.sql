@@ -66,37 +66,20 @@ INSERT INTO resources (resource_name, resource_type) VALUES
 ('Reddit r/SQL', 'Community');
 
 INSERT INTO projects
-
-(project_name,
- domain,
- estimated_difficulty,
- actual_difficulty,
- status,
- started_date,
- completion_date)
-
+(project_name, domain, difficulty, status, completion_date)
 VALUES
+('LevelUpDB', 'Database', 'Easy', 'Completed', '2026-06-30'),
 
-('LevelUpDB',
- 'Database',
- 'Medium',
- NULL,
- 'Building',
- '2026-06-17',
- NULL);
+('RiskRadarDB', 'Database', 'Medium', 'Completed', '2026-07-20'),
 
-INSERT INTO projects
-(project_name, domain, estimated_difficulty, actual_difficulty, status, started_date, completion_date)
-VALUES
-('RiskRadarDB', 'Database Management', 'Medium', 'Medium', 'Completed', '2026-06-21', '2026-06-28'),
+('SmartWarehouseDB', 'Database', 'Hard', 'In Progress', NULL),
 
-('SmartWarehouseDB', 'Database Management', 'Hard', NULL, 'In Progress', '2026-06-30', NULL),
+('Hospital Management DB', 'Database', 'Medium', 'Completed', '2026-06-18'),
 
-('BookStoreDB', 'Database Management', 'Easy', NULL, 'Planned', NULL, NULL),
+('Student Result System', 'Database', 'Easy', 'Completed', '2026-05-25'),
 
-('Employee Analytics DB', 'Data Analytics', 'Medium', NULL, 'Planned', NULL, NULL),
+('Library Management System', 'Database', 'Medium', 'Completed', '2026-06-08');
 
-('Hotel Reservation System', 'Database Management', 'Hard', NULL, 'Planned', NULL, NULL);
 
 INSERT INTO topic_resources
 (topic_id, resource_id)
