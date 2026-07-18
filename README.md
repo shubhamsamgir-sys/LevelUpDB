@@ -38,8 +38,8 @@ Many learners study without knowing:
 - 01_create_schemas.sql
 - 02_insert_sample_data.sql
 - 03_schema_updates.sql
-- 04_analytics_queries.sql
-- 05_indexing_analysis.sql
+- 04_data_migration.sql
+- 05_analytical_queries.sql
 
 ## Database Tables
 
