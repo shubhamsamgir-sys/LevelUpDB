@@ -35,12 +35,11 @@ Many learners study without knowing:
 
 ## SQL Files
 
-- 01_create_database.sql
-- 02_create_tables.sql
-- 03_insert_sample_data.sql
-- 04_schema_updates.sql
-- 05_analytics_queries.sql
-
+- 01_create_schemas.sql
+- 02_insert_sample_data.sql
+- 03_schema_updates.sql
+- 04_analytics_queries.sql
+- 05_indexing_analysis.sql
 
 ## Database Tables
 
@@ -76,7 +75,6 @@ Stores daily productivity statistics.
 
 Tracks personal projects.
 
-
 ## Analytical Insights
 
 The project can answer questions such as:
@@ -86,7 +84,6 @@ The project can answer questions such as:
 - What is my planning efficiency?
 - What is my average session length?
 - Which days were most productive?
-
 
 ## ER Diagram
 
